@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Loja.Microservices/Loja.Microservices.csproj" />
+  <Project Path="src/Loja.Monolito/Loja.Monolito.csproj" />
+  <Project Path="tests/Loja.Tests/Loja.Tests.csproj" />
+</Solution>
